@@ -41,6 +41,7 @@ Before running the project, ensure you have:
 
 ---
 
+
 ## 📥 Installation & Setup
 
 ### 1. Clone the Repository
@@ -137,6 +138,17 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 5.  Open a Pull Request
 
 ---
+<img width="975" height="833" alt="image" src="https://github.com/user-attachments/assets/23ece159-7738-45df-b126-b56b62f271d2" />
+<img width="598" height="628" alt="image" src="https://github.com/user-attachments/assets/7767c195-fad5-40ac-8863-5cd490a49e74" />
+<img width="940" height="451" alt="image" src="https://github.com/user-attachments/assets/1b314ac9-b9ac-4612-a5f2-57d747efe528" />
+<img width="940" height="657" alt="image" src="https://github.com/user-attachments/assets/194c72ed-784a-480a-94ac-c580f3fce020" />
+<img width="944" height="592" alt="image" src="https://github.com/user-attachments/assets/8104eb85-e640-462d-a456-bb71717862c8" />
+
+<img width="924" height="1018" alt="image" src="https://github.com/user-attachments/assets/22d0c92c-4fc7-400c-be8c-f0313d1bffbc" />
+
+
+
+
 
 ## 📄 License
 
